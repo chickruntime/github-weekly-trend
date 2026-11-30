@@ -1,68 +1,68 @@
 {
-  "week": "2026-W47",
-  "report_path": "weekly/2026-W47.md",
-  "overview": "이번 주 트렌드는 Claude Code·Codex 같은 코딩 에이전트를 중심으로 한 스킬(Agent Skills)과 MCP 생태계의 확장이 뚜렷하다. plannotator와 chrome-devtools-mcp처럼 에이전트의 리뷰·브라우저 제어를 돕는 도구와 last30days-skill, kubai-icons 같은 범용 스킬이 함께 주목받고 있다. 한편 인프라와 백엔드에서는 supavisor, rustfs, orchard처럼 자체 호스팅과 데이터 운영 도구가 꾸준히 관심을 끌고 있다.",
+  "week": "2026-W48",
+  "report_path": "weekly/2026-W48.md",
+  "overview": "이번 주 트렌드는 AI 코딩 에이전트를 중심으로 한 도구 생태계 확장이 두드러집니다. plannotator는 에이전트의 계획과 코드를 브라우저에서 리뷰하게 하고, chrome-devtools-mcp와 OpenSandbox는 에이전트가 브라우저와 격리 환경을 직접 다루도록 돕습니다. 여기에 ag-ui 같은 에이전트-프론트엔드 프로토콜과 a2ui의 generative UI까지 더해져, 에이전트가 만든 결과물을 사람이 검토하고 화면에 연결하는 인프라 쪽 관심이 커지고 있습니다.",
   "warnings": [],
   "top": [
     {
       "rank": 1,
       "full_name": "backnotprop/plannotator",
       "url": "https://github.com/backnotprop/plannotator",
-      "what": "Plannotator는 Claude Code, Codex, Gemini CLI 등 AI 코딩 에이전트의 계획·문서·코드 리뷰를 로컬 브라우저에서 주석 달고 피드백을 에이전트에 바로 보내는 TypeScript 도구다."
+      "what": "Plannotator는 Claude Code, Codex, Gemini CLI 등 AI 코딩 에이전트의 계획·문서·코드 리뷰를 브라우저에서 주석 달고 피드백을 에이전트에 바로 보내는 로컬 리뷰 도구다."
     },
     {
       "rank": 2,
       "full_name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
-      "what": "Google Stitch MCP 서버와 함께 쓰는 에이전트 스킬(Agent Skills) 모음으로, TypeScript 기반 레포다."
+      "what": "Google Stitch MCP 서버와 함께 쓰는 Agent Skills 모음으로, 디자인 생성·DESIGN.md 추출·React 등 코드 변환 스킬을 제공하는 TypeScript 레포다."
     },
     {
       "rank": 3,
       "full_name": "GoogleChrome/modern-web-guidance-src",
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-      "what": "Modern Web Guidance의 소스 레포로, 코딩 에이전트에 최신 웹 베스트 프랙티스를 주입하는 스킬을 작성·검증하는 코드와 문서를 담는다."
+      "what": "GoogleChrome/modern-web-guidance-src는 코딩 에이전트에 최신 웹 베스트 프랙티스를 주입하는 Modern Web Guidance 스킬의 소스 저장소다."
     },
     {
       "rank": 4,
-      "full_name": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "what": "Alibaba가 공개한 Go 기반 AI 코드 리뷰 CLI로, 결정론적 파이프라인과 LLM 에이전트를 결합해 라인 단위 리뷰 코멘트를 생성한다."
+      "full_name": "n8n-io/nod",
+      "url": "https://github.com/n8n-io/nod",
+      "what": "n8n이 만든 오픈소스 개인 에이전트 데스크톱 앱 Nod로, 자체 컴퓨터와 브라우저로 실제 웹사이트 작업을 수행한다."
     },
     {
       "rank": 5,
-      "full_name": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "what": "Reddit, X, YouTube, HN, Polymarket, 웹 등 여러 플랫폼을 병렬 검색해 참여도 기준으로 점수화하고 근거 있는 요약을 만드는 AI 에이전트 스킬이다."
+      "full_name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "what": "Alibaba가 만든 Go 기반 AI 코드 리뷰 CLI 도구로, 결정적 파이프라인과 LLM 에이전트를 결합해 라인 단위 리뷰 코멘트를 생성한다."
     },
     {
       "rank": 6,
-      "full_name": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "what": "코딩 에이전트가 실행 중인 Chrome을 제어하고 검사할 수 있게 해주는 MCP 서버이자 CLI, chrome-devtools-mcp입니다."
+      "full_name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "what": "여러 플랫폼(Reddit, X, YouTube, HN, Polymarket, 웹 등)을 병렬 검색해 참여도 기반으로 점수화하고 AI 에이전트가 근거 있는 요약을 만드는 agent skill입니다."
     },
     {
       "rank": 7,
-      "full_name": "tradermonty/claude-trading-skills",
-      "url": "https://github.com/tradermonty/claude-trading-skills",
-      "what": "Claude Code/Claude 웹용 Skills 형태로 제공되는 트레이딩 워크플로 툴킷으로, 시장 분석·차트·경제 캘린더·스크리너·전략 개발 스킬 모음이다."
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "what": "AI 코딩 에이전트가 살아있는 Chrome 브라우저를 제어하고 DevTools 기능으로 검사하게 해주는 MCP 서버이자 CLI, chrome-devtools-mcp입니다."
     },
     {
       "rank": 8,
-      "full_name": "ag-ui-protocol/ag-ui",
-      "url": "https://github.com/ag-ui-protocol/ag-ui",
-      "what": "AG-UI는 AI 에이전트를 프론트엔드 앱에 연결하는 오픈 이벤트 기반 프로토콜이며, 레포 설명은 'Bring Agents into Frontend Applications'다."
+      "full_name": "tradermonty/claude-trading-skills",
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "what": "Claude Code/Claude Skills 기반의 개인 투자자용 트레이딩 워크플로 툴킷으로, 시장 분석·차트·경제 캘린더·스크리너·전략 개발 스킬을 모은 레포다."
     },
     {
       "rank": 9,
-      "full_name": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "what": "Meta가 만든 오픈소스 디자인 시스템 Astryx로, React 19+와 StyleX 기반의 커스터마이즈 가능한 컴포넌트 라이브러리이며 현재 베타 단계다."
+      "full_name": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "what": "AG-UI는 AI 에이전트를 프론트엔드 앱에 연결하는 개방형 이벤트 기반 프로토콜이다. 스트리밍, 도구 호출, 공유 상태 등을 표준화한다."
     },
     {
       "rank": 10,
-      "full_name": "pookjw/HermesEnabler",
-      "url": "https://github.com/pookjw/HermesEnabler",
-      "what": "Apple Watch에서 Hermès 워치 페이스를 사용할 수 있게 해주는 Objective-C 기반 iOS/watchOS 앱 HermesEnabler2다."
+      "full_name": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "what": "Meta가 만든 오픈소스 React 디자인 시스템으로, StyleX 기반 150여 개 접근성 컴포넌트와 테마, CLI를 한 묶음으로 제공한다."
     }
   ],
   "categories": [
@@ -70,29 +70,29 @@
       "title": "🧱 백엔드",
       "items": [
         {
-          "full_name": "getarcaneapp/arcane",
-          "url": "https://github.com/getarcaneapp/arcane",
-          "what": "Arcane은 Docker 컨테이너, 이미지, Compose 스택을 관리하는 Go 기반 오픈소스 웹 관리 도구다."
+          "full_name": "opensandbox-group/OpenSandbox",
+          "url": "https://github.com/opensandbox-group/OpenSandbox",
+          "what": "AI 에이전트가 코드 실행, 명령어 수행, 파일 관리, 브라우저·데스크톱 조작을 격리된 샌드박스에서 하도록 돕는 오픈소스 런타임(Go)이다."
         },
         {
-          "full_name": "rustfs/rustfs",
-          "url": "https://github.com/rustfs/rustfs",
-          "what": "Rust로 작성된 고성능 분산 오브젝트 스토리지로, S3 API 호환을 제공하는 Apache 2.0 오픈소스 프로젝트다."
+          "full_name": "ModernRelay/omnigraph",
+          "url": "https://github.com/ModernRelay/omnigraph",
+          "what": "Omnigraph는 Lance 포맷 기반으로 오브젝트 스토리지에 저장되는 Rust 그래프 DB로, 브랜칭과 타입 온톨로지(.pg 스키마)를 지원한다."
         },
         {
-          "full_name": "plausible/analytics",
-          "url": "https://github.com/plausible/analytics",
-          "what": "Plausible Analytics는 쿠키 없이 동작하는 개인정보 중심 오픈소스 웹 분석 도구로, Google Analytics의 경량 대안이다."
+          "full_name": "supabase/realtime",
+          "url": "https://github.com/supabase/realtime",
+          "what": "Elixir와 Phoenix Framework로 만든 WebSocket 기반 실시간 서버로, Broadcast, Presence, Postgres Changes 기능을 제공한다."
         },
         {
-          "full_name": "mastodon/mastodon",
-          "url": "https://github.com/mastodon/mastodon",
-          "what": "Mastodon은 ActivityPub 기반의 자체 호스팅 가능한 오픈소스 소셜 네트워크 서버로, 여러 서버가 연합(Fediverse)을 이룬다."
+          "full_name": "liustack/sqlite",
+          "url": "https://github.com/liustack/sqlite",
+          "what": "liustack/sqlite는 CGO 없이 동작하는 Go용 SQLite 드라이버로, database/sql과 완전히 호환되며 C 컴파일러 없이 단일 정적 바이너리를 만들 수 있다."
         },
         {
-          "full_name": "supabase/supavisor",
-          "url": "https://github.com/supabase/supavisor",
-          "what": "Supabase가 만든 Elixir 기반 클라우드 네이티브 멀티테넌트 Postgres 커넥션 풀러로, 수많은 클라이언트 연결을 소수의 실제 Postgres 연결로 중계한다."
+          "full_name": "dmitriy-iliyov/spring-idempotency",
+          "url": "https://github.com/dmitriy-iliyov/spring-idempotency",
+          "what": "Spring Boot 기반 Idempotency-Key 헤더 구현 예제로, PostgreSQL과 Redis에 응답을 저장해 재시도 시 같은 결과를 재생한다."
         }
       ]
     },
@@ -100,29 +100,29 @@
       "title": "☁️ 인프라 / DevOps",
       "items": [
         {
-          "full_name": "linuxserver/docker-swag",
-          "url": "https://github.com/linuxserver/docker-swag",
-          "what": "Nginx 웹서버와 리버스 프록시, PHP 지원, Certbot 기반 Let's Encrypt/ZeroSSL 인증서 자동 발급·갱신, fail2ban 침입 차단을 묶은 Docker 이미지 SWAG입니다."
+          "full_name": "mack-a/v2ray-agent",
+          "url": "https://github.com/mack-a/v2ray-agent",
+          "what": "Xray-core, sing-box 등을 Bash로 설치·관리하는 8합 1 원클릭 프록시 배포 스크립트 레포입니다."
         },
         {
-          "full_name": "hackclub/orchard",
-          "url": "https://github.com/hackclub/orchard",
-          "what": "Hack Club Orchard는 Git 저장소를 연결하면 자체 서버에서 빌드하고 HTTPS로 실행해 주는 오픈소스 셀프호스팅 PaaS다."
+          "full_name": "wx-one/wxingress",
+          "url": "https://github.com/wx-one/wxingress",
+          "what": "ingress-nginx를 드롭인으로 대체하는 Go 기반 Kubernetes Ingress 컨트롤러로, NGINX Ingress Controller 코어 위에 Gateway API를 얹은 프로젝트다."
         },
         {
-          "full_name": "replit/datacat",
-          "url": "https://github.com/replit/datacat",
-          "what": "Replit가 만든 셀프호스팅 옵저버빌리티 플랫폼으로, 메트릭·로그·트레이스·대시보드·알림을 한 곳에서 제공하며 PostgreSQL 또는 ClickHouse에 데이터를 저장한다."
+          "full_name": "terraform-google-modules/terraform-google-project-factory",
+          "url": "https://github.com/terraform-google-modules/terraform-google-project-factory",
+          "what": "Terraform 모듈로, 공유 VPC, IAM, API 활성화 등 모범 사례가 적용된 Google Cloud 프로젝트를 생성·구성한다."
         },
         {
-          "full_name": "GoogleCloudPlatform/cloud-foundation-fabric",
-          "url": "https://github.com/GoogleCloudPlatform/cloud-foundation-fabric",
-          "what": "Google Cloud용 Terraform 모듈과 엔드투엔드 블루프린트를 모은 저장소로, 조직 랜딩 존 툴킷(FAST)을 포함한다."
+          "full_name": "Mic92/sops-nix",
+          "url": "https://github.com/Mic92/sops-nix",
+          "what": "sops 기반으로 NixOS에서 시크릿을 원자적이고 선언적으로 배포하는 Nix 모듈 레포다."
         },
         {
-          "full_name": "terraform-aws-modules/terraform-aws-lambda",
-          "url": "https://github.com/terraform-aws-modules/terraform-aws-lambda",
-          "what": "AWS Lambda 함수와 레이어를 생성하고, 의존성 빌드·패키징·배포까지 처리하는 Terraform 모듈 terraform-aws-lambda이다."
+          "full_name": "piyushsachdeva/CKA-2024",
+          "url": "https://github.com/piyushsachdeva/CKA-2024",
+          "what": "CKA(Certified Kubernetes Administrator) 자격증 준비를 위한 노트, 다이어그램, 실습 과제를 모은 YouTube 강의 연계 레포입니다."
         }
       ]
     },
@@ -130,24 +130,24 @@
       "title": "🎨 프론트엔드",
       "items": [
         {
-          "full_name": "sveltejs/svelte",
-          "url": "https://github.com/sveltejs/svelte",
-          "what": "Svelte는 선언적 컴포넌트를 DOM을 정밀하게 갱신하는 효율적인 JavaScript로 컴파일하는 웹 UI 컴파일러 프레임워크다."
+          "full_name": "a2ui-project/a2ui",
+          "url": "https://github.com/a2ui-project/a2ui",
+          "what": "A2UI(Agent-to-User Interface)는 에이전트가 레이아웃 데이터를 스트리밍하면 React, Angular, Lit, Flutter 등 네이티브 컴포넌트로 렌더링하는 오픈소스 generative UI 프레임워크다."
         },
         {
-          "full_name": "saadeghi/daisyui",
-          "url": "https://github.com/saadeghi/daisyui",
-          "what": "Tailwind CSS 기반의 무료 오픈소스 UI 컴포넌트 라이브러리 daisyUI(v5)입니다."
+          "full_name": "expo/exact",
+          "url": "https://github.com/expo/exact",
+          "what": "Exact는 웹, iOS, macOS, Android, Linux에서 동작하는 Rust 기반 올플랫폼 앱 프레임워크로, 각 플랫폼의 네이티브 렌더링을 그대로 쓴다."
         },
         {
-          "full_name": "dream-num/univer",
-          "url": "https://github.com/dream-num/univer",
-          "what": "Univer Office SDK는 자체 제품 안에 스프레드시트·문서 편집, 계산, 협업, 파일 처리를 넣을 수 있게 해주는 오픈소스 TypeScript 기반 Office SDK다."
+          "full_name": "opencoredev/islandcn",
+          "url": "https://github.com/opencoredev/islandcn",
+          "what": "shadcn으로 설치하는 React용 Dynamic Island 스타일 UI 컴포넌트 라이브러리로, 업로드·타이머·음악 재생 등 활동을 앱 상단의 하나의 아일랜드에 표시한다."
         },
         {
-          "full_name": "jquery/jquery",
-          "url": "https://github.com/jquery/jquery",
-          "what": "jQuery는 DOM 탐색, 이벤트 처리, AJAX, 애니메이션을 간소화하는 대표적인 JavaScript 라이브러리의 공식 소스 레포다."
+          "full_name": "mmdju/farsify",
+          "url": "https://github.com/mmdju/farsify",
+          "what": "페르시아어 및 RTL(우→좌) React 인터페이스용 오픈소스 컴포넌트 84종을 모은 shadcn 레지스트리 레포다."
         }
       ]
     },
@@ -155,14 +155,29 @@
       "title": "🖌️ 디자인 / 그래픽",
       "items": [
         {
-          "full_name": "missing-semester/missing-semester",
-          "url": "https://github.com/missing-semester/missing-semester",
-          "what": "MIT의 'The Missing Semester of Your CS Education' 강의 웹사이트 소스코드 레포로, 대학에서 가르치지 않는 셸, 도구, 개발 워크플로우를 다룬다."
+          "full_name": "software-mansion/typegpu-kit",
+          "url": "https://github.com/software-mansion/typegpu-kit",
+          "what": "TypeGPU 위에 만든 GPU 모듈 모음으로, 3D 조명 장면, 후처리, 파티클, 텍스트, glTF 모델, 시뮬레이션을 웹과 React Native에서 제공한다."
         },
         {
-          "full_name": "kubai087/kubai-icons",
-          "url": "https://github.com/kubai087/kubai-icons",
-          "what": "Claude Code·Codex 같은 코딩 에이전트에게 일관된 스타일의 애니메이션 아이콘을 그리게 하는 에이전트 스킬이며, React·Vue·SVG용 2,800여 개 오픈소스 아이콘과 브라우저 웹사이트를 함께 제공한다."
+          "full_name": "antfu/gpu-icons-search",
+          "url": "https://github.com/antfu/gpu-icons-search",
+          "what": "아이콘 검색어의 의미를 추론해 관련 아이콘 단어를 제안하는, 브라우저에서 도는 작은 WebGPU 모델 라이브러리다."
+        },
+        {
+          "full_name": "peleda-app/favicons",
+          "url": "https://github.com/peleda-app/favicons",
+          "what": "웹사이트 아이콘을 샌드박스된 깔끔한 SVG로 제공하고 라이트/다크 테마 색상을 헤더로 함께 내려주는 Rust 기반 파비콘·로고 API다."
+        },
+        {
+          "full_name": "ppcvote/ultralab-anim-icons",
+          "url": "https://github.com/ppcvote/ultralab-anim-icons",
+          "what": "HTML/CSS/SVG 기반의 움직이는 마이크로 아이콘 36개를 모은 MIT 라이선스 오픈소스 레포지토리입니다."
+        },
+        {
+          "full_name": "DEEIX-AI/cpui",
+          "url": "https://github.com/DEEIX-AI/cpui",
+          "what": "CPU로만 렌더링하는 Rust 네이티브 데스크톱 UI 프레임워크 CPUI로, GPU 없이 동작한다."
         }
       ]
     }

@@ -1,10 +1,14 @@
 {
   "repos": {
     "ChromeDevTools/chrome-devtools-mcp": [
-      "2026-W47"
+      "2026-W47",
+      "2026-W48"
     ],
     "CorentinTh/it-tools": [
       "2026-W46"
+    ],
+    "DEEIX-AI/cpui": [
+      "2026-W48"
     ],
     "Dieu-Merci-Ndenga/relay": [
       "2026-W46"
@@ -13,7 +17,8 @@
       "2026-W46"
     ],
     "GoogleChrome/modern-web-guidance-src": [
-      "2026-W47"
+      "2026-W47",
+      "2026-W48"
     ],
     "GoogleCloudPlatform/cloud-foundation-fabric": [
       "2026-W47"
@@ -24,30 +29,54 @@
     "KhronosGroup/SPIRV-Cross": [
       "2026-W46"
     ],
+    "Mic92/sops-nix": [
+      "2026-W48"
+    ],
+    "ModernRelay/omnigraph": [
+      "2026-W48"
+    ],
     "OWASP/wstg": [
       "2026-W46"
     ],
     "ZhuLinsen/daily_stock_analysis": [
       "2026-W46"
     ],
+    "a2ui-project/a2ui": [
+      "2026-W48"
+    ],
     "addyosmani/agent-skills": [
       "2026-W46"
     ],
     "ag-ui-protocol/ag-ui": [
-      "2026-W47"
+      "2026-W47",
+      "2026-W48"
+    ],
+    "alesha-pro/llm.asm": [
+      "2026-W48"
     ],
     "alibaba/open-code-review": [
-      "2026-W47"
+      "2026-W47",
+      "2026-W48"
     ],
     "animate-css/animate.css": [
       "2026-W46"
+    ],
+    "antfu/gpu-icons-search": [
+      "2026-W48"
     ],
     "anthropics/skills": [
       "2026-W46"
     ],
     "backnotprop/plannotator": [
       "2026-W46",
-      "2026-W47"
+      "2026-W47",
+      "2026-W48"
+    ],
+    "beautifulrem/tdl-next": [
+      "2026-W48"
+    ],
+    "dmitriy-iliyov/spring-idempotency": [
+      "2026-W48"
     ],
     "dotnet/skills": [
       "2026-W46"
@@ -57,6 +86,9 @@
     ],
     "elastic/elasticsearch": [
       "2026-W46"
+    ],
+    "expo/exact": [
+      "2026-W48"
     ],
     "expressjs/express": [
       "2026-W46"
@@ -71,7 +103,8 @@
       "2026-W46"
     ],
     "google-labs-code/stitch-skills": [
-      "2026-W47"
+      "2026-W47",
+      "2026-W48"
     ],
     "google/elephant-goldfish-model": [
       "2026-W46"
@@ -94,11 +127,17 @@
     "linuxserver/docker-swag": [
       "2026-W47"
     ],
+    "liustack/sqlite": [
+      "2026-W48"
+    ],
     "louislam/uptime-kuma": [
       "2026-W46"
     ],
     "lucas-martinic/polyfork-catalog": [
       "2026-W46"
+    ],
+    "mack-a/v2ray-agent": [
+      "2026-W48"
     ],
     "mastodon/mastodon": [
       "2026-W47"
@@ -108,7 +147,8 @@
     ],
     "meta/astryx": [
       "2026-W46",
-      "2026-W47"
+      "2026-W47",
+      "2026-W48"
     ],
     "milind-soni/OpenMausBot": [
       "2026-W46"
@@ -116,8 +156,18 @@
     "missing-semester/missing-semester": [
       "2026-W47"
     ],
+    "mmdju/farsify": [
+      "2026-W48"
+    ],
     "mvanhorn/last30days-skill": [
-      "2026-W47"
+      "2026-W47",
+      "2026-W48"
+    ],
+    "n8n-io/nod": [
+      "2026-W48"
+    ],
+    "nexu-io/opengame": [
+      "2026-W48"
     ],
     "nix-community/home-manager": [
       "2026-W46"
@@ -125,17 +175,35 @@
     "nvm-sh/nvm": [
       "2026-W47"
     ],
+    "obsidianmd/obsidian-skills": [
+      "2026-W48"
+    ],
     "ohmyzsh/ohmyzsh": [
       "2026-W47"
     ],
+    "opencoredev/islandcn": [
+      "2026-W48"
+    ],
+    "opensandbox-group/OpenSandbox": [
+      "2026-W48"
+    ],
+    "peleda-app/favicons": [
+      "2026-W48"
+    ],
     "pi-hole/pi-hole": [
       "2026-W46"
+    ],
+    "piyushsachdeva/CKA-2024": [
+      "2026-W48"
     ],
     "plausible/analytics": [
       "2026-W47"
     ],
     "pookjw/HermesEnabler": [
       "2026-W47"
+    ],
+    "ppcvote/ultralab-anim-icons": [
+      "2026-W48"
     ],
     "replit/datacat": [
       "2026-W47"
@@ -158,6 +226,15 @@
     "sloemo01/diorama": [
       "2026-W46"
     ],
+    "software-mansion/typegpu-kit": [
+      "2026-W48"
+    ],
+    "sol1560/Captae": [
+      "2026-W48"
+    ],
+    "supabase/realtime": [
+      "2026-W48"
+    ],
     "supabase/supavisor": [
       "2026-W47"
     ],
@@ -173,8 +250,12 @@
     "terraform-aws-modules/terraform-aws-vpc": [
       "2026-W46"
     ],
+    "terraform-google-modules/terraform-google-project-factory": [
+      "2026-W48"
+    ],
     "tradermonty/claude-trading-skills": [
-      "2026-W47"
+      "2026-W47",
+      "2026-W48"
     ],
     "vercel-labs/agent-browser": [
       "2026-W46"
@@ -190,6 +271,9 @@
     ],
     "we-promise/sure": [
       "2026-W46"
+    ],
+    "wx-one/wxingress": [
+      "2026-W48"
     ]
   }
 }
