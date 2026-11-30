@@ -69,9 +69,19 @@ def build_messages(markdown: str, week: str, report_url: str) -> list[dict]:
 
 
 def post(webhook: str, payload: dict) -> None:
-    resp = httpx.post(webhook, json=payload, timeout=30)
-    resp.raise_for_status()
+    resp = httpx.post(
+        webhook,
+        json=payload,
+        timeout=30
+    )
 
+    resp.raise_for_status()
+    if resp.text.strip() != "ok":
+        raise RuntimeError(
+            f"Slack webhook failed: "
+            f"status={resp.status_code}, "
+            f"response={resp.text}"
+        )
 
 def main() -> int:
     ap = argparse.ArgumentParser()
