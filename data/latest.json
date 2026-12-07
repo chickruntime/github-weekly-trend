@@ -1,68 +1,68 @@
 {
-  "week": "2026-W48",
-  "report_path": "weekly/2026-W48.md",
-  "overview": "이번 주 트렌드는 AI 코딩 에이전트를 중심으로 한 도구 생태계 확장이 두드러집니다. plannotator는 에이전트의 계획과 코드를 브라우저에서 리뷰하게 하고, chrome-devtools-mcp와 OpenSandbox는 에이전트가 브라우저와 격리 환경을 직접 다루도록 돕습니다. 여기에 ag-ui 같은 에이전트-프론트엔드 프로토콜과 a2ui의 generative UI까지 더해져, 에이전트가 만든 결과물을 사람이 검토하고 화면에 연결하는 인프라 쪽 관심이 커지고 있습니다.",
+  "week": "2026-W49",
+  "report_path": "weekly/2026-W49.md",
+  "overview": "이번 주 트렌드는 AI 에이전트 생태계에 집중돼 있습니다. Claude Code 스킬 번들인 Claude-BugHunter, 다이어그램 스킬 diagram-design, 여러 봇을 운영하는 orca, 그리고 30일 기준 리서치 스킬 last30days-skill 등이 눈에 띕니다. 한편 Anthropic의 formal-math처럼 Lean 4로 기계 검증된 수학·이론 컴퓨터과학 형식화가 공개되며 AI와 형식 검증의 접점도 주목받았습니다. 인프라와 백엔드 쪽에서는 mcp-toolbox가 에이전트를 기업 DB에 연결하는 흐름을 보여줍니다.",
   "warnings": [],
   "top": [
     {
       "rank": 1,
-      "full_name": "backnotprop/plannotator",
-      "url": "https://github.com/backnotprop/plannotator",
-      "what": "Plannotator는 Claude Code, Codex, Gemini CLI 등 AI 코딩 에이전트의 계획·문서·코드 리뷰를 브라우저에서 주석 달고 피드백을 에이전트에 바로 보내는 로컬 리뷰 도구다."
+      "full_name": "anthropics/formal-math",
+      "url": "https://github.com/anthropics/formal-math",
+      "what": "Anthropic이 공개한 기계 검증된 Lean 4 형식화 모음으로, 리만 제타 영점, 3SUM/APSP 복잡도, ETH, VP≠VNP 등 여섯 개 프로젝트를 담는다."
     },
     {
       "rank": 2,
-      "full_name": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "what": "Google Stitch MCP 서버와 함께 쓰는 Agent Skills 모음으로, 디자인 생성·DESIGN.md 추출·React 등 코드 변환 스킬을 제공하는 TypeScript 레포다."
+      "full_name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "what": "VoltAgent/awesome-design-md는 Stripe, Linear, Vercel 등 유명 브랜드 웹사이트의 디자인 시스템을 분석한 DESIGN.md 파일 모음 레포다."
     },
     {
       "rank": 3,
-      "full_name": "GoogleChrome/modern-web-guidance-src",
-      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-      "what": "GoogleChrome/modern-web-guidance-src는 코딩 에이전트에 최신 웹 베스트 프랙티스를 주입하는 Modern Web Guidance 스킬의 소스 저장소다."
+      "full_name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "what": "heretic은 학습 없이 LLM의 행동을 수정하는 Python 도구로, 검열(거부 응답) 제거를 기본으로 하며 슬롭, 아첨 감소 등도 설정으로 지원한다."
     },
     {
       "rank": 4,
-      "full_name": "n8n-io/nod",
-      "url": "https://github.com/n8n-io/nod",
-      "what": "n8n이 만든 오픈소스 개인 에이전트 데스크톱 앱 Nod로, 자체 컴퓨터와 브라우저로 실제 웹사이트 작업을 수행한다."
+      "full_name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "what": "Python 기반 AI 에이전트 스킬로, Reddit, X, YouTube, TikTok, HN, Polymarket 등 15개 이상 소스를 병렬 검색해 특정 주제를 최근 30일 기준으로 조사한다."
     },
     {
       "rank": 5,
-      "full_name": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "what": "Alibaba가 만든 Go 기반 AI 코드 리뷰 CLI 도구로, 결정적 파이프라인과 LLM 에이전트를 결합해 라인 단위 리뷰 코멘트를 생성한다."
+      "full_name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "what": "AutoClip은 긴 영상, 링크, 라이브 스트림을 숏폼 클립으로 자동 편집하는 오픈소스 로컬 우선 AI 영상 편집 데스크톱 도구다."
     },
     {
       "rank": 6,
-      "full_name": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "what": "여러 플랫폼(Reddit, X, YouTube, HN, Polymarket, 웹 등)을 병렬 검색해 참여도 기반으로 점수화하고 AI 에이전트가 근거 있는 요약을 만드는 agent skill입니다."
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "what": "Orca는 자신의 Claude Code, Codex 등 구독을 활용해 여러 봇(에이전트)을 운영하는 오픈소스 에이전트 IDE다."
     },
     {
       "rank": 7,
-      "full_name": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "what": "AI 코딩 에이전트가 살아있는 Chrome 브라우저를 제어하고 DevTools 기능으로 검사하게 해주는 MCP 서버이자 CLI, chrome-devtools-mcp입니다."
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "what": "OpenUI는 스트리밍에 최적화된 컴팩트한 OpenUI Lang으로 LLM이 생성하는 UI를 렌더링하는 프레임워크로, React, Vue, Svelte, Angular를 지원한다."
     },
     {
       "rank": 8,
-      "full_name": "tradermonty/claude-trading-skills",
-      "url": "https://github.com/tradermonty/claude-trading-skills",
-      "what": "Claude Code/Claude Skills 기반의 개인 투자자용 트레이딩 워크플로 툴킷으로, 시장 분석·차트·경제 캘린더·스크리너·전략 개발 스킬을 모은 레포다."
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "what": "Claude Code용 버그 헌팅·외부 레드팀 스킬 번들로, 스킬 85개와 슬래시 명령 16개를 제공하는 Python 기반 레포다."
     },
     {
       "rank": 9,
-      "full_name": "ag-ui-protocol/ag-ui",
-      "url": "https://github.com/ag-ui-protocol/ag-ui",
-      "what": "AG-UI는 AI 에이전트를 프론트엔드 앱에 연결하는 개방형 이벤트 기반 프로토콜이다. 스트리밍, 도구 호출, 공유 상태 등을 표준화한다."
+      "full_name": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "what": "CrossDesk는 컴퓨터, 브라우저, 모바일, 터미널에서 접속할 수 있는 경량 크로스플랫폼 원격 데스크톱 도구로, 여러 기기를 한 화면에서 보는 DeskHub를 포함한다."
     },
     {
       "rank": 10,
-      "full_name": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "what": "Meta가 만든 오픈소스 React 디자인 시스템으로, StyleX 기반 150여 개 접근성 컴포넌트와 테마, CLI를 한 묶음으로 제공한다."
+      "full_name": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "what": "cathrynlavery/diagram-design은 Claude Code, Codex, Cursor 등에서 쓰는 에이전트 스킬로, 54가지 다이어그램을 자체 포함 HTML+SVG 파일로 그려준다."
     }
   ],
   "categories": [
@@ -70,29 +70,29 @@
       "title": "🧱 백엔드",
       "items": [
         {
-          "full_name": "opensandbox-group/OpenSandbox",
-          "url": "https://github.com/opensandbox-group/OpenSandbox",
-          "what": "AI 에이전트가 코드 실행, 명령어 수행, 파일 관리, 브라우저·데스크톱 조작을 격리된 샌드박스에서 하도록 돕는 오픈소스 런타임(Go)이다."
+          "full_name": "googleapis/mcp-toolbox",
+          "url": "https://github.com/googleapis/mcp-toolbox",
+          "what": "MCP Toolbox for Databases는 AI 에이전트, IDE, 앱을 기업 데이터베이스에 연결하는 오픈소스 MCP 서버다."
         },
         {
-          "full_name": "ModernRelay/omnigraph",
-          "url": "https://github.com/ModernRelay/omnigraph",
-          "what": "Omnigraph는 Lance 포맷 기반으로 오브젝트 스토리지에 저장되는 Rust 그래프 DB로, 브랜칭과 타입 온톨로지(.pg 스키마)를 지원한다."
+          "full_name": "apache/kafka",
+          "url": "https://github.com/apache/kafka",
+          "what": "Apache Kafka는 대규모 데이터 파이프라인과 스트리밍 분석을 위한 분산 이벤트 스트리밍 플랫폼이다."
         },
         {
-          "full_name": "supabase/realtime",
-          "url": "https://github.com/supabase/realtime",
-          "what": "Elixir와 Phoenix Framework로 만든 WebSocket 기반 실시간 서버로, Broadcast, Presence, Postgres Changes 기능을 제공한다."
+          "full_name": "apache/cassandra",
+          "url": "https://github.com/apache/cassandra",
+          "what": "Apache Cassandra는 선형 확장성과 내결함성을 갖춘 오픈소스 분산 트랜잭션 데이터베이스로, 행 단위 파티션 저장 구조를 사용한다."
         },
         {
-          "full_name": "liustack/sqlite",
-          "url": "https://github.com/liustack/sqlite",
-          "what": "liustack/sqlite는 CGO 없이 동작하는 Go용 SQLite 드라이버로, database/sql과 완전히 호환되며 C 컴파일러 없이 단일 정적 바이너리를 만들 수 있다."
+          "full_name": "phoenixframework/phoenix",
+          "url": "https://github.com/phoenixframework/phoenix",
+          "what": "Elixir로 작성된 웹 프레임워크 Phoenix로, 프로토타입부터 프로덕션까지 쓸 수 있는 웹 및 API 서버 기반을 제공한다."
         },
         {
-          "full_name": "dmitriy-iliyov/spring-idempotency",
-          "url": "https://github.com/dmitriy-iliyov/spring-idempotency",
-          "what": "Spring Boot 기반 Idempotency-Key 헤더 구현 예제로, PostgreSQL과 Redis에 응답을 저장해 재시도 시 같은 결과를 재생한다."
+          "full_name": "laravel/framework",
+          "url": "https://github.com/laravel/framework",
+          "what": "Laravel 웹 애플리케이션 프레임워크의 핵심 코어 코드를 담은 레포로, 표현력 있고 우아한 문법이 특징이다."
         }
       ]
     },
@@ -100,29 +100,29 @@
       "title": "☁️ 인프라 / DevOps",
       "items": [
         {
-          "full_name": "mack-a/v2ray-agent",
-          "url": "https://github.com/mack-a/v2ray-agent",
-          "what": "Xray-core, sing-box 등을 Bash로 설치·관리하는 8합 1 원클릭 프록시 배포 스크립트 레포입니다."
+          "full_name": "terraform-google-modules/terraform-google-kubernetes-engine",
+          "url": "https://github.com/terraform-google-modules/terraform-google-kubernetes-engine",
+          "what": "Google Cloud GKE 클러스터와 노드 풀을 opinionated 기본값으로 생성·구성하는 Terraform 모듈(terraform-google-kubernetes-engine)이다."
         },
         {
-          "full_name": "wx-one/wxingress",
-          "url": "https://github.com/wx-one/wxingress",
-          "what": "ingress-nginx를 드롭인으로 대체하는 Go 기반 Kubernetes Ingress 컨트롤러로, NGINX Ingress Controller 코어 위에 Gateway API를 얹은 프로젝트다."
+          "full_name": "cloudposse/terraform-aws-ecs-container-definition",
+          "url": "https://github.com/cloudposse/terraform-aws-ecs-container-definition",
+          "what": "AWS ECS 태스크 정의에 들어가는 컨테이너 정의(container definitions) JSON을 생성하는 Terraform 모듈이다."
         },
         {
-          "full_name": "terraform-google-modules/terraform-google-project-factory",
-          "url": "https://github.com/terraform-google-modules/terraform-google-project-factory",
-          "what": "Terraform 모듈로, 공유 VPC, IAM, API 활성화 등 모범 사례가 적용된 Google Cloud 프로젝트를 생성·구성한다."
+          "full_name": "NixOS/nixpkgs",
+          "url": "https://github.com/NixOS/nixpkgs",
+          "what": "Nix 패키지 매니저용 14만 개 이상의 소프트웨어 패키지 모음이자 순수 함수형 Linux 배포판인 NixOS를 구현한 레포입니다."
         },
         {
-          "full_name": "Mic92/sops-nix",
-          "url": "https://github.com/Mic92/sops-nix",
-          "what": "sops 기반으로 NixOS에서 시크릿을 원자적이고 선언적으로 배포하는 Nix 모듈 레포다."
+          "full_name": "techiescamp/ckne-learning-path",
+          "url": "https://github.com/techiescamp/ckne-learning-path",
+          "what": "CKNE(Certified Kubernetes Network Engineer) 시험 대비를 위한 도메인별 학습 경로로, 개념 노트·YAML 실습·명령어 치트시트를 담은 레포다."
         },
         {
-          "full_name": "piyushsachdeva/CKA-2024",
-          "url": "https://github.com/piyushsachdeva/CKA-2024",
-          "what": "CKA(Certified Kubernetes Administrator) 자격증 준비를 위한 노트, 다이어그램, 실습 과제를 모은 YouTube 강의 연계 레포입니다."
+          "full_name": "oreondev/terraform-production-checklist",
+          "url": "https://github.com/oreondev/terraform-production-checklist",
+          "what": "Terraform 프로덕션 체크리스트(36항목) 문서와, 레포를 검사하는 Go CLI 도구 tfchecklist 및 GitHub Action을 함께 제공하는 레포다."
         }
       ]
     },
@@ -130,24 +130,29 @@
       "title": "🎨 프론트엔드",
       "items": [
         {
-          "full_name": "a2ui-project/a2ui",
-          "url": "https://github.com/a2ui-project/a2ui",
-          "what": "A2UI(Agent-to-User Interface)는 에이전트가 레이아웃 데이터를 스트리밍하면 React, Angular, Lit, Flutter 등 네이티브 컴포넌트로 렌더링하는 오픈소스 generative UI 프레임워크다."
+          "full_name": "mrdoob/three.js",
+          "url": "https://github.com/mrdoob/three.js",
+          "what": "three.js는 웹 브라우저에서 3D 장면을 쉽게 만들 수 있게 해주는 JavaScript 3D 라이브러리로, WebGL과 WebGPU 렌더러를 제공한다."
         },
         {
-          "full_name": "expo/exact",
-          "url": "https://github.com/expo/exact",
-          "what": "Exact는 웹, iOS, macOS, Android, Linux에서 동작하는 Rust 기반 올플랫폼 앱 프레임워크로, 각 플랫폼의 네이티브 렌더링을 그대로 쓴다."
+          "full_name": "greensock/GSAP",
+          "url": "https://github.com/greensock/GSAP",
+          "what": "GSAP(GreenSock Animation Platform)는 CSS, SVG, canvas, React, WebGL 등 JavaScript로 건드릴 수 있는 거의 모든 대상을 애니메이션하는 프레임워크 무관 라이브러리다."
         },
         {
-          "full_name": "opencoredev/islandcn",
-          "url": "https://github.com/opencoredev/islandcn",
-          "what": "shadcn으로 설치하는 React용 Dynamic Island 스타일 UI 컴포넌트 라이브러리로, 업로드·타이머·음악 재생 등 활동을 앱 상단의 하나의 아일랜드에 표시한다."
+          "full_name": "open-webui/open-webui",
+          "url": "https://github.com/open-webui/open-webui",
+          "what": "Open WebUI는 Ollama와 OpenAI 호환 API를 연결하고 ACP 기반 에이전트도 추가할 수 있는 자체 호스팅 AI 플랫폼이다."
         },
         {
-          "full_name": "mmdju/farsify",
-          "url": "https://github.com/mmdju/farsify",
-          "what": "페르시아어 및 RTL(우→좌) React 인터페이스용 오픈소스 컴포넌트 84종을 모은 shadcn 레지스트리 레포다."
+          "full_name": "lissy93/dashy",
+          "url": "https://github.com/lissy93/dashy",
+          "what": "Dashy는 Vue로 만든 자체 호스팅 개인 대시보드이자 홈랩용 홈페이지로, 상태 확인, 위젯, 테마, 아이콘 팩, UI 편집기를 제공한다."
+        },
+        {
+          "full_name": "ryanoasis/nerd-fonts",
+          "url": "https://github.com/ryanoasis/nerd-fonts",
+          "what": "Nerd Fonts는 개발자용 폰트에 Font Awesome, Devicons, Octicons 등 수천 개의 아이콘(글리프)을 패치해 넣은 아이콘 폰트 모음과 패치 도구다."
         }
       ]
     },
@@ -155,29 +160,19 @@
       "title": "🖌️ 디자인 / 그래픽",
       "items": [
         {
-          "full_name": "software-mansion/typegpu-kit",
-          "url": "https://github.com/software-mansion/typegpu-kit",
-          "what": "TypeGPU 위에 만든 GPU 모듈 모음으로, 3D 조명 장면, 후처리, 파티클, 텍스트, glTF 모델, 시뮬레이션을 웹과 React Native에서 제공한다."
+          "full_name": "patriciogonzalezvivo/lygia",
+          "url": "https://github.com/patriciogonzalezvivo/lygia",
+          "what": "LYGIA는 GLSL, HLSL, Metal, WGSL, CUDA 등 여러 셰이더 언어를 지원하는 세분화된 셰이더 함수 라이브러리다."
         },
         {
-          "full_name": "antfu/gpu-icons-search",
-          "url": "https://github.com/antfu/gpu-icons-search",
-          "what": "아이콘 검색어의 의미를 추론해 관련 아이콘 단어를 제안하는, 브라우저에서 도는 작은 WebGPU 모델 라이브러리다."
+          "full_name": "Hairline-UI/hairline-icons",
+          "url": "https://github.com/Hairline-UI/hairline-icons",
+          "what": "Hairline-UI/hairline-icons는 16·20px 크기에 맞춰 그린 React 아이콘 세트로, Outline과 Solid 두 스타일을 MIT 라이선스로 제공하는 shadcn 설치형 라이브러리다."
         },
         {
-          "full_name": "peleda-app/favicons",
-          "url": "https://github.com/peleda-app/favicons",
-          "what": "웹사이트 아이콘을 샌드박스된 깔끔한 SVG로 제공하고 라이트/다크 테마 색상을 헤더로 함께 내려주는 Rust 기반 파비콘·로고 API다."
-        },
-        {
-          "full_name": "ppcvote/ultralab-anim-icons",
-          "url": "https://github.com/ppcvote/ultralab-anim-icons",
-          "what": "HTML/CSS/SVG 기반의 움직이는 마이크로 아이콘 36개를 모은 MIT 라이선스 오픈소스 레포지토리입니다."
-        },
-        {
-          "full_name": "DEEIX-AI/cpui",
-          "url": "https://github.com/DEEIX-AI/cpui",
-          "what": "CPU로만 렌더링하는 Rust 네이티브 데스크톱 UI 프레임워크 CPUI로, GPU 없이 동작한다."
+          "full_name": "reactmotionkit/motionkit",
+          "url": "https://github.com/reactmotionkit/motionkit",
+          "what": "shadcn/ui용 애니메이션 React 컴포넌트 모음으로, 소스 코드를 shadcn CLI로 프로젝트에 직접 복사해 쓰는 MIT 라이선스 레포다."
         }
       ]
     }
