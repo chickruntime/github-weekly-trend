@@ -4,10 +4,11 @@
 
 설정·동작 방식: [docs/SETUP.md](docs/SETUP.md)
 
-**👉 최신 리포트: [2026-W49](weekly/2026-W49.md)**
+**👉 최신 리포트: [2026-W50](weekly/2026-W50.md)**
 
 ## 🗂️ 아카이브
 
+- [2026-W50](weekly/2026-W50.md)
 - [2026-W49](weekly/2026-W49.md)
 - [2026-W48](weekly/2026-W48.md)
 - [2026-W47](weekly/2026-W47.md)

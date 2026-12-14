@@ -1,5 +1,8 @@
 {
   "repos": {
+    "BitterSecurity/Decepticon": [
+      "2026-W50"
+    ],
     "ChromeDevTools/chrome-devtools-mcp": [
       "2026-W47",
       "2026-W48"
@@ -15,6 +18,9 @@
     ],
     "DimitriFourny/vibeOS": [
       "2026-W49"
+    ],
+    "FreeTubeApp/FreeTube": [
+      "2026-W50"
     ],
     "FrigadeHQ/yogurt": [
       "2026-W46"
@@ -32,6 +38,9 @@
     "HybridRobotics/supermimic": [
       "2026-W46"
     ],
+    "Infisical/infisical": [
+      "2026-W50"
+    ],
     "KhronosGroup/SPIRV-Cross": [
       "2026-W46"
     ],
@@ -41,11 +50,17 @@
     "ModernRelay/omnigraph": [
       "2026-W48"
     ],
+    "Niko1221/Strata": [
+      "2026-W50"
+    ],
     "NixOS/nixpkgs": [
       "2026-W49"
     ],
     "OWASP/wstg": [
       "2026-W46"
+    ],
+    "RinDig/icm-architect": [
+      "2026-W50"
     ],
     "VoltAgent/awesome-design-md": [
       "2026-W49"
@@ -73,6 +88,9 @@
     "animate-css/animate.css": [
       "2026-W46"
     ],
+    "anomalyco/tear": [
+      "2026-W50"
+    ],
     "antfu/gpu-icons-search": [
       "2026-W48"
     ],
@@ -88,6 +106,9 @@
     "apache/kafka": [
       "2026-W49"
     ],
+    "aquila-lab/wonder-icons": [
+      "2026-W50"
+    ],
     "backnotprop/plannotator": [
       "2026-W46",
       "2026-W47",
@@ -102,8 +123,17 @@
     "cloudposse/terraform-aws-ecs-container-definition": [
       "2026-W49"
     ],
+    "conductor-oss/conductor": [
+      "2026-W50"
+    ],
+    "dissolve-ui/dissolve": [
+      "2026-W50"
+    ],
     "dmitriy-iliyov/spring-idempotency": [
       "2026-W48"
+    ],
+    "dockur/macos": [
+      "2026-W50"
     ],
     "dotnet/skills": [
       "2026-W46"
@@ -123,8 +153,14 @@
     "expressjs/express": [
       "2026-W46"
     ],
+    "fluxcd/flux2": [
+      "2026-W50"
+    ],
     "getarcaneapp/arcane": [
       "2026-W47"
+    ],
+    "goharbor/harbor": [
+      "2026-W50"
     ],
     "goldbergyoni/nodebestpractices": [
       "2026-W47"
@@ -151,8 +187,29 @@
     "hackclub/orchard": [
       "2026-W47"
     ],
+    "helm/helm": [
+      "2026-W50"
+    ],
+    "hindsightai/hindsight": [
+      "2026-W50"
+    ],
+    "jellyfin/jellyfin": [
+      "2026-W50"
+    ],
+    "jesdga95/basalt": [
+      "2026-W50"
+    ],
     "jquery/jquery": [
       "2026-W47"
+    ],
+    "jubayer910/Loopo": [
+      "2026-W50"
+    ],
+    "jundot/omlx": [
+      "2026-W50"
+    ],
+    "juspay/hyperswitch": [
+      "2026-W50"
     ],
     "kajisho5/ffmpeg-skill": [
       "2026-W47"
@@ -160,11 +217,20 @@
     "keycloak/keycloak": [
       "2026-W46"
     ],
+    "knadh/oat": [
+      "2026-W50"
+    ],
+    "koala73/worldmonitor": [
+      "2026-W50"
+    ],
     "kubai087/kubai-icons": [
       "2026-W47"
     ],
     "kunkundi/crossdesk": [
       "2026-W49"
+    ],
+    "langbot-app/LangBot": [
+      "2026-W50"
     ],
     "laravel/framework": [
       "2026-W49"
@@ -187,6 +253,9 @@
     "mack-a/v2ray-agent": [
       "2026-W48"
     ],
+    "magnitudedev/magnitude": [
+      "2026-W50"
+    ],
     "mastodon/mastodon": [
       "2026-W47"
     ],
@@ -198,11 +267,20 @@
       "2026-W47",
       "2026-W48"
     ],
+    "microsoft/Web-Dev-For-Beginners": [
+      "2026-W50"
+    ],
+    "mikeroyal/Self-Hosting-Guide": [
+      "2026-W50"
+    ],
     "milind-soni/OpenMausBot": [
       "2026-W46"
     ],
     "missing-semester/missing-semester": [
       "2026-W47"
+    ],
+    "mksglu/context-mode": [
+      "2026-W50"
     ],
     "mmdju/farsify": [
       "2026-W48"
@@ -278,6 +356,15 @@
     "ppcvote/ultralab-anim-icons": [
       "2026-W48"
     ],
+    "prettier/prettier": [
+      "2026-W50"
+    ],
+    "prometheus/prometheus": [
+      "2026-W50"
+    ],
+    "rancher/rancher": [
+      "2026-W50"
+    ],
     "reactmotionkit/motionkit": [
       "2026-W49"
     ],
@@ -312,7 +399,8 @@
       "2026-W48"
     ],
     "stablyai/orca": [
-      "2026-W49"
+      "2026-W49",
+      "2026-W50"
     ],
     "supabase/realtime": [
       "2026-W48"
@@ -322,6 +410,9 @@
     ],
     "sveltejs/svelte": [
       "2026-W47"
+    ],
+    "sveltejs/svelte.dev": [
+      "2026-W50"
     ],
     "techiescamp/ckne-learning-path": [
       "2026-W49"
@@ -342,11 +433,15 @@
       "2026-W48"
     ],
     "thesysdev/openui": [
-      "2026-W49"
+      "2026-W49",
+      "2026-W50"
     ],
     "tradermonty/claude-trading-skills": [
       "2026-W47",
       "2026-W48"
+    ],
+    "unslothai/unsloth": [
+      "2026-W50"
     ],
     "vercel-labs/agent-browser": [
       "2026-W46"
@@ -368,6 +463,12 @@
     ],
     "wx-one/wxingress": [
       "2026-W48"
+    ],
+    "ydj515/ui-pattern-atlas": [
+      "2026-W50"
+    ],
+    "youraipulse/Form": [
+      "2026-W50"
     ],
     "zhouxiaoka/autoclip": [
       "2026-W49"
