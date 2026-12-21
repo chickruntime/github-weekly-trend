@@ -1,68 +1,68 @@
 {
-  "week": "2026-W50",
-  "report_path": "weekly/2026-W50.md",
-  "overview": "이번 주 트렌드는 로컬 AI 추론과 에이전트 도구에 집중돼 있다. magnitudedev/magnitude와 jesdga95/basalt, Niko1221/Strata는 일반 PC나 Mac, NVIDIA GPU에서 대형 모델을 돌리려는 흐름을 보여주고, mksglu/context-mode와 stablyai/orca는 코딩 에이전트의 컨텍스트 관리와 운영 환경을 다룬다. 인프라 쪽에서는 conductor-oss/conductor처럼 내구성 있는 워크플로 실행과 Kubernetes 생태계 도구들이 꾸준히 주목받았다.",
+  "week": "2026-W51",
+  "report_path": "weekly/2026-W51.md",
+  "overview": "이번 주 트렌드는 AI 에이전트 주변 도구에 집중됐다. Decepticon 같은 자율 레드팀 에이전트, claude-code-best-practice와 context-mode처럼 코딩 에이전트의 설정과 컨텍스트를 다듬는 레포, cinetic·archify 같은 에이전트 스킬이 함께 주목받았다. 보안 쪽에서는 Trivy와 Betterleaks가 공급망과 시크릿 점검 수요를 보여줬고, 로컬 추론 엔진 magnitude와 셀프호스팅 지원 데스크 libredesk도 눈에 띄었다.",
   "warnings": [],
   "top": [
     {
       "rank": 1,
-      "full_name": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "what": "GPU, RAM, SSD에 모델을 분산 배치해 일반 Mac·PC에서도 대형 오픈 모델을 돌리는 Rust 기반 오픈소스 추론 엔진이다."
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "what": "Decepticon은 실제 공격 체인(정찰, 익스플로잇, 권한 상승, 횡적 이동, C2)을 자율적으로 수행하는 레드팀용 오픈소스 AI 해킹 에이전트다."
     },
     {
       "rank": 2,
-      "full_name": "RinDig/icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "what": "에이전트 스킬 icm-architect는 어떤 프로세스나 아이디어를 폴더 구조가 곧 에이전트 아키텍처인 ICM 워크스페이스로 설계하거나 기존 폴더를 재구성한다."
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "what": "OpenAI가 공개한 Codex 플러그인 예제를 모아 둔 큐레이션 레포로, 플러그인별 manifest와 skills, MCP 설정 등을 담고 있다."
     },
     {
       "rank": 3,
-      "full_name": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "what": "LangBot은 Slack, Discord, Telegram, 企業微信, 飞书, 钉钉 등 채팅 앱 안에서 동작하는 오픈소스 AI 에이전트 플랫폼이다."
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "what": "Claude Code 사용법을 정리한 베스트 프랙티스 모음 레포로, 서브에이전트·커맨드·스킬·훅·MCP 등 설정 구조와 실제 구현 예시를 담고 있다."
     },
     {
       "rank": 4,
-      "full_name": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "what": "Context Mode는 코딩 에이전트의 도구 출력을 컨텍스트 창 밖 로컬 샌드박스와 SQLite FTS5 인덱스로 옮기는 무료 로컬 플러그인이다."
+      "full_name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "what": "HentaiPark는 여러 성인 콘텐츠 사이트의 만화, 영상, ASMR, 소설, 게임 자원을 한데 모아 검색·열람·재생·다운로드할 수 있는 TypeScript 기반 크로스플랫폼 클라이언트입니다."
     },
     {
       "rank": 5,
-      "full_name": "jesdga95/basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "what": "NVIDIA Blackwell GPU에 최적화된 C++ 기반 로컬 LLM 추론 엔진으로, OpenAI·Anthropic 호환 API 서버를 제공합니다."
+      "full_name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "what": "Rust와 GPUI Kit으로 만든 현대적인 Windows 작업 관리자 Argus(Ray-lea/Argus)입니다."
     },
     {
       "rank": 6,
-      "full_name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "what": "Decepticon은 실제 공격 체인(정찰, 익스플로잇, 권한 상승, 횡적 이동, C2)을 수행하는 자율형 레드팀 AI 에이전트 오픈소스 프로젝트다."
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "what": "코딩 에이전트에게 모션 디자인 기능을 부여하는 스킬로, 코드로 시네마틱 런칭 영상과 모션 그래픽을 만든다."
     },
     {
       "rank": 7,
-      "full_name": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "what": "OpenUI는 스트리밍 우선 언어(OpenUI Lang)로 모델이 생성한 UI를 렌더링하는 프레임워크로, React·Vue·Svelte·Angular·SwiftUI·Jetpack Compose를 지원한다."
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "what": "Context Mode는 코딩 에이전트의 도구 출력을 로컬 샌드박스와 SQLite FTS5 검색으로 처리해 컨텍스트 창 밖에 두는 무료 로컬 플러그인이다."
     },
     {
       "rank": 8,
-      "full_name": "Niko1221/Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "what": "Strata는 일반 PC와 Mac에서 대형 AI 모델을 원클릭으로 설치해 로컬에서 채팅, 코딩, 이미지 작업을 돌리는 C++ 기반 오픈소스 추론 앱이다."
+      "full_name": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "what": "단일 바이너리로 배포되는 오픈소스 셀프호스팅 고객지원 데스크로, 이메일·라이브챗·WhatsApp 문의를 한 곳에서 처리하는 Go 프로젝트다."
     },
     {
       "rank": 9,
-      "full_name": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "what": "AI 뉴스 집계, 지정학 이슈, 해상 chokepoint, 시장, 국가 리스크를 한 화면에 보여주는 오픈소스 실시간 글로벌 인텔리전스 대시보드이자 REST API·MCP 서버다."
+      "full_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "what": "Gemini API, SDK, 모델 상호작용을 위한 에이전트 스킬 모음으로, 코딩 에이전트에 최신 API 지식을 제공하는 레포다."
     },
     {
       "rank": 10,
-      "full_name": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "what": "Orca는 자신의 Claude Code, Codex 등 구독을 활용해 여러 봇(에이전트)을 함께 운영하는 오픈소스 에이전트 IDE다."
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "what": "GPU, RAM, SSD에 모델을 분산 배치해 일반 Mac과 PC에서 대형 오픈 모델을 돌리는 Rust 기반 오픈소스 추론 엔진이다."
     }
   ],
   "categories": [
@@ -70,89 +70,58 @@
       "title": "🧱 백엔드",
       "items": [
         {
-          "full_name": "rancher/rancher",
-          "url": "https://github.com/rancher/rancher",
-          "what": "Rancher는 프로덕션에서 컨테이너를 운영하는 조직을 위한 오픈소스 컨테이너 관리 플랫폼으로, Kubernetes를 어디서나 쉽게 실행하게 해준다."
+          "full_name": "aquasecurity/trivy",
+          "url": "https://github.com/aquasecurity/trivy",
+          "what": "Trivy는 컨테이너 이미지, 파일시스템, Git 저장소, VM 이미지, Kubernetes를 스캔해 취약점, 설정 오류, 시크릿, SBOM, 라이선스를 찾는 Go 기반 보안 스캐너다."
         },
         {
-          "full_name": "juspay/hyperswitch",
-          "url": "https://github.com/juspay/hyperswitch",
-          "what": "Rust로 만든 오픈소스 결제 인프라 플랫폼 Hyperswitch로, 여러 PSP·결제수단·볼트를 모듈처럼 골라 연결할 수 있다."
+          "full_name": "gofiber/fiber",
+          "url": "https://github.com/gofiber/fiber",
+          "what": "Fiber는 Express에서 영감을 받아 Go로 작성된 웹 프레임워크이며, 가장 빠른 Go HTTP 엔진인 Fasthttp 위에 구축되어 있습니다."
         },
         {
-          "full_name": "conductor-oss/conductor",
-          "url": "https://github.com/conductor-oss/conductor",
-          "what": "Conductor는 워크플로와 AI 에이전트를 내구성 있게(durable execution) 실행하는 오픈소스 오케스트레이션 엔진으로, 각 완료 단계를 저장해 크래시나 배포 후에도 중단 지점부터 재개한다."
+          "full_name": "milvus-io/milvus",
+          "url": "https://github.com/milvus-io/milvus",
+          "what": "Milvus는 Go와 C++로 만든 고성능 클라우드 네이티브 벡터 데이터베이스로, 대규모 ANN 벡터 검색을 지원하는 오픈소스 프로젝트다."
         },
         {
-          "full_name": "goharbor/harbor",
-          "url": "https://github.com/goharbor/harbor",
-          "what": "Harbor는 정책, RBAC, 취약점 스캔, 서명 기능을 갖춘 CNCF 졸업 프로젝트 컨테이너 레지스트리로, 컨테이너 이미지와 OCI 아티팩트를 관리한다."
+          "full_name": "unitycatalog/unitycatalog",
+          "url": "https://github.com/unitycatalog/unitycatalog",
+          "what": "Unity Catalog는 데이터, AI 모델, 에이전트 자산을 하나의 인터페이스로 관리하는 오픈소스 멀티모달 카탈로그 서버다."
         },
         {
-          "full_name": "jellyfin/jellyfin",
-          "url": "https://github.com/jellyfin/jellyfin",
-          "what": "Jellyfin은 자체 미디어 서버를 운영해 영화, 음악 등을 여러 기기로 스트리밍하는 오픈소스 미디어 시스템의 C# 백엔드 서버 레포다."
+          "full_name": "betterleaks/betterleaks",
+          "url": "https://github.com/betterleaks/betterleaks",
+          "what": "Betterleaks는 소스 코드, Git 저장소, 컨테이너 이미지, 로그에서 유출된 시크릿을 찾아내는 Go 기반 시크릿 스캐너다."
         }
       ]
     },
     {
       "title": "☁️ 인프라 / DevOps",
-      "items": [
-        {
-          "full_name": "fluxcd/flux2",
-          "url": "https://github.com/fluxcd/flux2",
-          "what": "Kubernetes 클러스터를 Git 레포·OCI 아티팩트 등 설정 소스와 동기화하고 배포를 자동화하는 CNCF 졸업 프로젝트 flux2 (GitOps Toolkit 기반)다."
-        },
-        {
-          "full_name": "helm/helm",
-          "url": "https://github.com/helm/helm",
-          "what": "Helm은 Kubernetes 애플리케이션을 Chart라는 패키지 단위로 설치·관리하는 Kubernetes 패키지 매니저다."
-        },
-        {
-          "full_name": "prometheus/prometheus",
-          "url": "https://github.com/prometheus/prometheus",
-          "what": "Prometheus는 CNCF 프로젝트인 시스템·서비스 모니터링 도구이자 시계열 데이터베이스로, 메트릭 수집·PromQL 질의·알림을 제공한다."
-        },
-        {
-          "full_name": "dockur/macos",
-          "url": "https://github.com/dockur/macos",
-          "what": "Docker 컨테이너 안에서 macOS를 실행하는 프로젝트로, 이미지 자동 다운로드와 무인 설치를 지원한다."
-        },
-        {
-          "full_name": "mikeroyal/Self-Hosting-Guide",
-          "url": "https://github.com/mikeroyal/Self-Hosting-Guide",
-          "what": "mikeroyal/Self-Hosting-Guide는 셀프 호스팅용 소프트웨어와 하드웨어를 정리한 awesome 스타일의 큐레이션 가이드 레포다."
-        }
-      ]
+      "items": []
     },
     {
       "title": "🎨 프론트엔드",
       "items": [
         {
-          "full_name": "prettier/prettier",
-          "url": "https://github.com/prettier/prettier",
-          "what": "Prettier는 JavaScript, TypeScript, CSS, HTML, GraphQL, Markdown 등을 지원하는 의견이 강한(opinionated) 코드 포매터다."
+          "full_name": "tt-a1i/archify",
+          "url": "https://github.com/tt-a1i/archify",
+          "what": "tt-a1i/archify는 아이디어, 계획, 코드베이스를 검증된 인터랙티브 HTML 다이어그램이나 한 페이지 답변으로 바꿔주는 AI 에이전트 스킬이다."
         },
         {
-          "full_name": "sveltejs/svelte.dev",
-          "url": "https://github.com/sveltejs/svelte.dev",
-          "what": "Svelte 공식 사이트(svelte.dev)의 소스 코드를 담은 레포로, 문서·튜토리얼·블로그·예제와 관련 패키지를 포함한다."
+          "full_name": "juliangarnier/anime",
+          "url": "https://github.com/juliangarnier/anime",
+          "what": "CSS, SVG, HTML, WebGL, Canvas2D 등 다양한 대상을 애니메이션하는 경량 JavaScript 애니메이션 엔진 Anime.js(v5)입니다."
         },
         {
-          "full_name": "knadh/oat",
-          "url": "https://github.com/knadh/oat",
-          "what": "Oat는 의존성이 없는 초경량 시맨틱 HTML·CSS·JS UI 컴포넌트 라이브러리로, 약 10KB 크기다."
+          "full_name": "alex-shpak/hugo-book",
+          "url": "https://github.com/alex-shpak/hugo-book",
+          "what": "Hugo 기반의 문서 사이트 테마로, 플레인 북처럼 단순하게 만들어진 CSS 중심 프로젝트다."
         },
         {
-          "full_name": "FreeTubeApp/FreeTube",
-          "url": "https://github.com/FreeTubeApp/FreeTube",
-          "what": "FreeTube는 프라이버시를 중시해 만든 오픈소스 데스크톱 YouTube 플레이어로, Electron 기반으로 Windows, macOS, Linux를 지원한다."
-        },
-        {
-          "full_name": "microsoft/Web-Dev-For-Beginners",
-          "url": "https://github.com/microsoft/Web-Dev-For-Beginners",
-          "what": "Microsoft가 만든 12주 과정의 웹 개발 입문 커리큘럼으로, JavaScript·HTML·CSS를 24개 레슨과 실습 프로젝트로 배운다."
+          "full_name": "AutomaApp/automa",
+          "url": "https://github.com/AutomaApp/automa",
+          "what": "Automa는 블록을 연결해 브라우저 작업을 자동화하는 Vue 기반 Chrome/Firefox 확장 프로그램이다."
         }
       ]
     },
@@ -160,29 +129,19 @@
       "title": "🖌️ 디자인 / 그래픽",
       "items": [
         {
-          "full_name": "dissolve-ui/dissolve",
-          "url": "https://github.com/dissolve-ui/dissolve",
-          "what": "React Native와 React용 애니메이션 라이브러리로, 뷰를 Skia 스냅샷으로 떠서 그레인으로 쪼개 Reanimated 4로 흩날리는 효과를 낸다."
+          "full_name": "d2lang/d2",
+          "url": "https://github.com/d2lang/d2",
+          "what": "D2는 텍스트 스크립트를 다이어그램으로 바꿔 주는 Go 기반 오픈소스 다이어그램 선언 언어이자 CLI입니다."
         },
         {
-          "full_name": "aquila-lab/wonder-icons",
-          "url": "https://github.com/aquila-lab/wonder-icons",
-          "what": "Wonder 디자인 시스템의 인터페이스 아이콘 328종을 16·20·24px 크기별로 따로 그린 아이콘 라이브러리다."
+          "full_name": "sixthsurge/photon",
+          "url": "https://github.com/sixthsurge/photon",
+          "what": "Minecraft용 게임플레이 중심 셰이더 팩 Photon으로, GLSL로 작성되었으며 Iris 또는 OptiFine에서 동작한다."
         },
         {
-          "full_name": "youraipulse/Form",
-          "url": "https://github.com/youraipulse/Form",
-          "what": "SVG·PNG 로고를 액체 금속, 히트맵, 프로스티드 글래스 소재로 바꿔 애니메이션으로 만드는 로컬 브라우저 도구 Form입니다."
-        },
-        {
-          "full_name": "ydj515/ui-pattern-atlas",
-          "url": "https://github.com/ydj515/ui-pattern-atlas",
-          "what": "React, TypeScript, Tailwind CSS로 만든 UI 패턴 카탈로그로, 인터랙티브 데모와 복사해 쓸 수 있는 컴포넌트 구현을 함께 제공합니다."
-        },
-        {
-          "full_name": "jubayer910/Loopo",
-          "url": "https://github.com/jubayer910/Loopo",
-          "what": "Loopo는 React와 Tailwind CSS v4 기반의 무료 오픈소스 대시보드 디자인 시스템으로, 378개 컴포넌트와 18개 페이지, 라이트/다크 토큰, 동일한 Figma 키트를 제공한다."
+          "full_name": "jothepro/doxygen-awesome-css",
+          "url": "https://github.com/jothepro/doxygen-awesome-css",
+          "what": "Doxygen HTML 문서를 현대적으로 꾸며 주는 커스텀 CSS 테마로, 많은 CSS 변수로 세부 조정이 가능하다."
         }
       ]
     }

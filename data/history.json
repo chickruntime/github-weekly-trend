@@ -1,7 +1,11 @@
 {
   "repos": {
+    "AutomaApp/automa": [
+      "2026-W51"
+    ],
     "BitterSecurity/Decepticon": [
-      "2026-W50"
+      "2026-W50",
+      "2026-W51"
     ],
     "ChromeDevTools/chrome-devtools-mcp": [
       "2026-W47",
@@ -44,6 +48,9 @@
     "KhronosGroup/SPIRV-Cross": [
       "2026-W46"
     ],
+    "Leonxlnx/cinetic": [
+      "2026-W51"
+    ],
     "Mic92/sops-nix": [
       "2026-W48"
     ],
@@ -56,8 +63,14 @@
     "NixOS/nixpkgs": [
       "2026-W49"
     ],
+    "NousResearch/hermes-agent": [
+      "2026-W51"
+    ],
     "OWASP/wstg": [
       "2026-W46"
+    ],
+    "Ray-lea/Argus": [
+      "2026-W51"
     ],
     "RinDig/icm-architect": [
       "2026-W50"
@@ -71,6 +84,9 @@
     "a2ui-project/a2ui": [
       "2026-W48"
     ],
+    "abhinavxd/libredesk": [
+      "2026-W51"
+    ],
     "addyosmani/agent-skills": [
       "2026-W46"
     ],
@@ -80,6 +96,9 @@
     ],
     "alesha-pro/llm.asm": [
       "2026-W48"
+    ],
+    "alex-shpak/hugo-book": [
+      "2026-W51"
     ],
     "alibaba/open-code-review": [
       "2026-W47",
@@ -106,6 +125,9 @@
     "apache/kafka": [
       "2026-W49"
     ],
+    "aquasecurity/trivy": [
+      "2026-W51"
+    ],
     "aquila-lab/wonder-icons": [
       "2026-W50"
     ],
@@ -117,6 +139,9 @@
     "beautifulrem/tdl-next": [
       "2026-W48"
     ],
+    "betterleaks/betterleaks": [
+      "2026-W51"
+    ],
     "cathrynlavery/diagram-design": [
       "2026-W49"
     ],
@@ -125,6 +150,9 @@
     ],
     "conductor-oss/conductor": [
       "2026-W50"
+    ],
+    "d2lang/d2": [
+      "2026-W51"
     ],
     "dissolve-ui/dissolve": [
       "2026-W50"
@@ -159,6 +187,9 @@
     "getarcaneapp/arcane": [
       "2026-W47"
     ],
+    "gofiber/fiber": [
+      "2026-W51"
+    ],
     "goharbor/harbor": [
       "2026-W50"
     ],
@@ -170,6 +201,9 @@
     ],
     "google-deepmind/mujoco": [
       "2026-W46"
+    ],
+    "google-gemini/gemini-skills": [
+      "2026-W51"
     ],
     "google-labs-code/stitch-skills": [
       "2026-W47",
@@ -199,11 +233,17 @@
     "jesdga95/basalt": [
       "2026-W50"
     ],
+    "jothepro/doxygen-awesome-css": [
+      "2026-W51"
+    ],
     "jquery/jquery": [
       "2026-W47"
     ],
     "jubayer910/Loopo": [
       "2026-W50"
+    ],
+    "juliangarnier/anime": [
+      "2026-W51"
     ],
     "jundot/omlx": [
       "2026-W50"
@@ -254,10 +294,14 @@
       "2026-W48"
     ],
     "magnitudedev/magnitude": [
-      "2026-W50"
+      "2026-W50",
+      "2026-W51"
     ],
     "mastodon/mastodon": [
       "2026-W47"
+    ],
+    "mattpocock/skills": [
+      "2026-W51"
     ],
     "meshy-dev/ThreeRT": [
       "2026-W46"
@@ -276,11 +320,15 @@
     "milind-soni/OpenMausBot": [
       "2026-W46"
     ],
+    "milvus-io/milvus": [
+      "2026-W51"
+    ],
     "missing-semester/missing-semester": [
       "2026-W47"
     ],
     "mksglu/context-mode": [
-      "2026-W50"
+      "2026-W50",
+      "2026-W51"
     ],
     "mmdju/farsify": [
       "2026-W48"
@@ -319,6 +367,9 @@
     ],
     "openai/mcpfs": [
       "2026-W49"
+    ],
+    "openai/plugins": [
+      "2026-W51"
     ],
     "opencoredev/islandcn": [
       "2026-W48"
@@ -383,8 +434,17 @@
     "saadeghi/daisyui": [
       "2026-W47"
     ],
+    "shanraisshan/claude-code-best-practice": [
+      "2026-W51"
+    ],
     "sherlock-project/sherlock": [
       "2026-W46"
+    ],
+    "shiyu-coder/Kronos": [
+      "2026-W51"
+    ],
+    "sixthsurge/photon": [
+      "2026-W51"
     ],
     "skudra-go/ant": [
       "2026-W46"
@@ -439,6 +499,15 @@
     "tradermonty/claude-trading-skills": [
       "2026-W47",
       "2026-W48"
+    ],
+    "tt-a1i/archify": [
+      "2026-W51"
+    ],
+    "twobirdsfly/Hentai-Park": [
+      "2026-W51"
+    ],
+    "unitycatalog/unitycatalog": [
+      "2026-W51"
     ],
     "unslothai/unsloth": [
       "2026-W50"
